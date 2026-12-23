@@ -2,6 +2,8 @@
 
 A signature pad for React Native, drawn natively in Swift and Kotlin. No WebView.
 
+![A signature drawn on iOS and Android, with the saved image below each pad](https://raw.githubusercontent.com/ArunKumarBhardwaj/react-native-signpad/main/docs/screenshot.png)
+
 - **The page stays still while you sign.** Works inside scroll views, modals, sheets and draggable parents with nothing to turn off.
 - **Same API as `react-native-signature-canvas`.** Change the import and keep your code.
 - **Same line on iOS, Android and web.** One drawing method, checked against shared test data.
