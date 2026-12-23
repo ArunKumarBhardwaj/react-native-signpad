@@ -39,7 +39,7 @@
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
     "test": "bob build && node --test tests/*.test.mjs",
-    "test:swift": "swiftc -o lib/engine-test ios/Core/InkEngine.swift tests/engine.swift && lib/engine-test"
+    "test:swift": "mkdir -p build && swiftc -o build/engine-test ios/Core/InkEngine.swift tests/engine.swift && build/engine-test"
   },
   "keywords": [
     "react-native",
