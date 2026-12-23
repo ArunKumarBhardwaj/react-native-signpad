@@ -25,5 +25,5 @@
     "target": "ESNext",
     "verbatimModuleSyntax": true
   },
-  "exclude": ["example/android", "example/ios", "lib", "node_modules"]
+  "exclude": ["example/android", "example/ios", "lib", "node_modules", "test-app"]
 }
